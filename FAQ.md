@@ -1,8 +1,8 @@
 This page includes frequently-asked questions about docker-magento.
 
-<a name="#userpassword">What is username and password in installer?</a>
-<a href="#adminuri">What is admin panel URL?</a>
-<a href="#production">Is it possible to use docker-magento for production?</a>
+* <a href="#userpassword">What is username and password in installer?</a>
+* <a href="#adminuri">What is admin panel URL?</a>
+* <a href="#production">Is it possible to use docker-magento for production?</a>
 
 <a name="#userpassword" />
 
