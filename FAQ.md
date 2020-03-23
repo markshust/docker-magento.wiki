@@ -22,4 +22,4 @@ This page includes frequently-asked questions about docker-magento.
 
 **Is it possible to run docker-magento in production?**
 
-For security reasons it is not recommended to run docker-magento in production. Also currently mkcert works only giving certificates for your localhost and does not have [ACME-server](https://github.com/FiloSottile/mkcert/issues/154).
+> For security reasons it is not recommended to run docker-magento in production. Also currently mkcert works only giving certificates for your localhost and does not have [ACME-server](https://github.com/FiloSottile/mkcert/issues/154).
