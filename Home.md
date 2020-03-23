@@ -1,4 +1,4 @@
-[[images/docker-magento-logo-tagline-640.png]]
+[[https://github.com/hitchhooker/docker-magento/wiki/images/docker-magento-logo-tagline-640.png]]
 
 Docker-magento is easy to install docker configuration for Magento development. It is desgined to be used in localhost development.
 
