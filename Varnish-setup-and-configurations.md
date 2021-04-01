@@ -23,7 +23,7 @@ emgag/varnish has varnish 6, but it has no VAC.
 
 **Configuration:**
 
-The main magic is in default.conf file
+The main magic is in default.conf file - so varnish is a reverse proxy
 
 location / {
 
