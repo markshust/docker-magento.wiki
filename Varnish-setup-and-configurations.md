@@ -84,6 +84,8 @@ The valid varnish setup should return the next http headers for cached pages:
 
 [https://docs.varnish-software.com/varnish-administration-console/installation/install/](https://docs.varnish-software.com/varnish-administration-console/installation/install/)
 
+[https://www.varnish-software.com/wiki/content/tutorials/varnish/sample_vclTemplate.html](https://www.varnish-software.com/wiki/content/tutorials/varnish/sample_vclTemplate.html)
+
 **Ways for improvement:**
 
 Compile geoip lib to default varnish image
