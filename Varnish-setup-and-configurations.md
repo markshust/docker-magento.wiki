@@ -57,7 +57,7 @@ location / {
 
 **NOTICE:** in varnish.vcl we should fix the next line at the top of the file:
 
-**From** .url = "/pub/health_check.php"; **To** .url = "/health_check.php";
+**From** `.url = "/pub/health_check.php";` **To** `.url = "/health_check.php";`
 
 ![https://i.ibb.co/kc9y93b/varnish-vcl.png](https://i.ibb.co/kc9y93b/varnish-vcl.png)
 
