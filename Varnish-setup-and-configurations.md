@@ -55,6 +55,9 @@ location / {
 
 **NOTICE:** before clicking "Export VCL for Varnish *", please, fill in all information above and save it, that magento vcl code generator could substitute placeholders with right values.
 
+**NOTICE:** in varnish.vcl we should fix the next line at the top of the file:
+
+**From** .url = "/pub/health_check.php"; **To** .url = "/health_check.php";
 
 ![https://i.ibb.co/kc9y93b/varnish-vcl.png](https://i.ibb.co/kc9y93b/varnish-vcl.png)
 
