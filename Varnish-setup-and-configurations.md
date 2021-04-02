@@ -61,6 +61,8 @@ location / {
 
 ![https://i.ibb.co/kc9y93b/varnish-vcl.png](https://i.ibb.co/kc9y93b/varnish-vcl.png)
 
+**NOTICE:** It takes 10-20 seconds for varnish loading, after varnish starting - you will always get 503 error from varnish during varnish heating. So, just wait a little bit.
+
 The last step, it's to setup cache:clean command.
 
 `bin/magento setup:config:set --http-cache-hosts=varnish:6081`
