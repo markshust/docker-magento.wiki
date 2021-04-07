@@ -96,3 +96,12 @@ The valid varnish setup should return the next http headers for cached pages:
 Compile geoip lib to default varnish image
 
 Remove hardcoded host machine ip -> **host.docker.gateway:172.28.0.1**
+
+**TROUBLESHOOTING:**
+
+If varnish returns 503 error always, please, go bypassing varnish port (for example 8080 port) to this url:
+http(s)://example.com/health_check.php - this url should't return 500 errors
+
+To purge varnish cache via cli you can use this command:
+
+`curl -XPURGE -H "X-Magento-Tags-Pattern: .*" localhost:80`
